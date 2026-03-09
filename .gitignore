@@ -1,0 +1,52 @@
+# Flutter/Dart
+.dart_tool/
+build/
+*.apk
+*.aab
+*.ipa
+*.dSYM.zip
+*.dSYM
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/app/*.iml
+android/*.iml
+android/local.properties
+android/gradle/
+android/gradlew
+android/gradlew.bat
+
+# iOS
+ios/.generated/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Podfile.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Mac
+.DS_Store
+
+# Windows
+windows/
+*.exe
+*.msi
+
+# Project specific
+firebase.json
+.metadata
